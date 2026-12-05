@@ -1,0 +1,6 @@
+{
+  "name": "StillGrove",
+  "description": "Calm student focus timer, app and short-video blocker, screen-time insights, growing focus garden, and study rooms with friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
